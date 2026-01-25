@@ -2,6 +2,16 @@
 
 # Player Characters
 
+## Thomasin Hale
+
+## John "Doc" Holliday 
+
+## Hafiz Rifat
+
+## Phoebe Whitlow
+
 # Key NPCs
+
+## [E. A. Wallis Budge](https://github.com/kaseido/Space-1889-After/wiki/E.-A.-Wallis-Budge)
 
 # Setting 
