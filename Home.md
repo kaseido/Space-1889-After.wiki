@@ -25,3 +25,5 @@
 
 ## [The Landscape Answer](https://github.com/kaseido/Space-1889-After/wiki/The-Landscape-Answer)
 
+## [Martian Landscape Primer for the GM](https://github.com/kaseido/Space-1889-After/wiki/Martian-Landscape-Primer-for-the-GM)
+
