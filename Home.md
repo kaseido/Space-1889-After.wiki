@@ -18,3 +18,7 @@
 
 ## [The Falkenrath Expedition](https://github.com/kaseido/Space-1889-After/wiki/The-Falkenrath-Expedition)
 
+# GM Guides
+
+## [The Landscape Answer](https://github.com/kaseido/Space-1889-After/wiki/The-Landscape-Answer)
+
