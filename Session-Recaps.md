@@ -5,3 +5,4 @@
 ### [Session 2: The 10:15 to Parhoon](https://github.com/kaseido/Space-1889-After/wiki/Session-2:-The-10:15-to-Parhoon)
 ### [Session 3: Two Degrees, Part 1](https://github.com/kaseido/Space-1889-After/wiki/Session-3:-Two-Degrees,-Part-1)
 ### [Session 3: Two Degrees, Part 2](https://github.com/kaseido/Space-1889-After/wiki/Session-3:-Two-Degrees,-Part-2)
+### [Session 4: The Irregular District](https://github.com/kaseido/Space-1889-After/wiki/Session-4:-The-Irregular-District)
