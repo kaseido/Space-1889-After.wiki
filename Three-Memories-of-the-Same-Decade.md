@@ -4,7 +4,7 @@ How the Hiatus Is Misremembered
 
 No power on Mars agrees on what the years 1889–1899 were. This disagreement is not accidental.
 ________________________________________
-**The British Memory: The Narrow Escape**
+_**The British Memory: The Narrow Escape**_
 
 In British colonial histories, the Hiatus is framed as:
 
