@@ -1,5 +1,7 @@
-Ancient Martian Planetary Infrastructure
-Overview
+**Ancient Martian Planetary Infrastructure**
+
+**Overview**
+
 The Meridian System is an ancient planetary engineering network built by the canal civilization of Mars. Its purpose was not simply irrigation, but planetary-scale environmental regulation.
 The system appears to have managed:
 •	water distribution
@@ -9,7 +11,8 @@ The system appears to have managed:
 Rather than a single machine, the system is a distributed network of control sites, observational markers, and canal infrastructure.
 The system functioned for centuries before being deliberately shut down.
 ________________________________________
-The Philosophy of the System
+**The Philosophy of the System**
+
 The canal civilization understood Mars as a declining planetary environment that required careful management.
 Their approach was not industrial exploitation but long-term stewardship.
 The Meridian System allowed them to:
@@ -19,7 +22,8 @@ The Meridian System allowed them to:
 However, the system also forced difficult decisions about where resources should be allocated and where decline would be allowed to proceed.
 This tension eventually led to the system’s abandonment.
 ________________________________________
-Structure of the System
+**Structure of the System**
+
 The Meridian System consists of three interacting layers.
 ________________________________________
 1. Canal Infrastructure
@@ -59,7 +63,8 @@ Travelers practicing the Watching tradition often visit these stones to observe 
 The stones functioned as the field observation layer of the Meridian System.
 They allowed the civilization to collect decentralized environmental data over long periods.
 ________________________________________
-Operational Logic
+**Operational Logic**
+
 The Meridian System appears to have worked through long-term environmental observation rather than constant intervention.
 The process likely followed this cycle:
 1.	Environmental conditions were observed at Witness Stones.
@@ -68,7 +73,8 @@ The process likely followed this cycle:
 4.	Adjustments were made to the canal network where necessary.
 This structure allowed the civilization to respond to planetary changes across centuries.
 ________________________________________
-The Mercy Judgment
+**The Mercy Judgment**
+
 Evidence suggests that the canal civilization eventually reached a decision known as the Mercy Judgment.
 This judgment concluded that continued intervention in Mars’s environment would eventually cause greater suffering than allowing natural decline.
 Rather than allowing the system to fail catastrophically, the civilization appears to have:
@@ -77,7 +83,8 @@ Rather than allowing the system to fail catastrophically, the civilization appea
 •	preserved the infrastructure for observation
 Kheperet-Thosor may have been the location where this decision was formally enacted.
 ________________________________________
-Current Status of the System
+**Current Status of the System**
+
 The Meridian System is largely dormant.
 The canals still exist but operate only as passive watercourses.
 Most Meridian Nodes appear to be abandoned or forgotten.
@@ -85,7 +92,8 @@ Many human and Martian institutions doubt that the system ever functioned as a c
 However, scattered evidence suggests the infrastructure remains partially intact.
 If reactivated, the system might once again regulate environmental conditions across parts of Mars.
 ________________________________________
-Historical Memory
+**Historical Memory**
+
 Knowledge of the Meridian System has been largely lost.
 Different groups preserve fragments of understanding.
 The Chapter
@@ -101,7 +109,8 @@ Human researchers tend to view the system primarily as:
 •	potential scientific breakthrough
 Few yet understand the full cultural context of the system.
 ________________________________________
-Narrative Role in the Campaign
+**Narrative Role in the Campaign**
+
 The Meridian System is the central technological mystery of the campaign.
 It serves as:
 •	a lost planetary infrastructure
@@ -113,7 +122,8 @@ The players must ultimately decide whether the system should:
 •	or be reactivated
 Each choice carries consequences for Mars and its inhabitants.
 ________________________________________
-Themes of the System
+**Themes of the System**
+
 The Meridian System reinforces several themes central to the campaign.
 •	the limits of technological control
 •	the ethics of planetary engineering
