@@ -30,6 +30,7 @@
 ### [Martian Landscape Primer for the GM](https://github.com/kaseido/Space-1889-After/wiki/Martian-Landscape-Primer-for-the-GM)
 
 ### [Running the Reflavored Magic of Venn and Tal](https://github.com/kaseido/Space-1889-After/wiki/Reflavored-Magic)
+### [Foundational Worldbuilding](https://github.com/kaseido/Space-1889-After/wiki/Foundational-Wordbuilding)
 
 ## [Session Recaps](https://github.com/kaseido/Space-1889-After/wiki/Session-Recaps)
 
