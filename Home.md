@@ -4,17 +4,17 @@
 ## [Kheperet-Thosor](https://github.com/kaseido/Space-1889-After/wiki/Kheperet%E2%80%90Thosor)
 
 
-# Player Characters
+## Player Characters
 
-## Thomasin Hale
+### Thomasin Hale
 
-## John "Doc" Holliday 
+### John "Doc" Holliday 
 
-## Hafiz Rifat
+### Hafiz Rifat
 
-## Phoebe Whitlow
+### Phoebe Whitlow
 
-# Key NPCs
+## Key NPCs
 
-## [E. A. Wallis Budge](https://github.com/kaseido/Space-1889-After/wiki/E.-A.-Wallis-Budge)
+### [E. A. Wallis Budge](https://github.com/kaseido/Space-1889-After/wiki/E.-A.-Wallis-Budge)
 
