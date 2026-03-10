@@ -1,29 +1,31 @@
 ![alt](https://github.com/kaseido/Space-1889-After/blob/main/campaign%20wallpaper.png)
 
-# Setting 
-## [Kheperet-Thosor](https://github.com/kaseido/Space-1889-After/wiki/Kheperet%E2%80%90Thosor)
+## Setting 
+### [Kheperet-Thosor](https://github.com/kaseido/Space-1889-After/wiki/Kheperet%E2%80%90Thosor)
 
-## [The Meridian System](https://github.com/kaseido/Space-1889-After/wiki/The-Meridian-System)
+### [The Meridian System](https://github.com/kaseido/Space-1889-After/wiki/The-Meridian-System)
 
-# Culture
+## Culture
 
-## [The Watching Tradition](https://github.com/kaseido/Space-1889-After/wiki/The-Watching-Tradition)
+### [The Watching Tradition](https://github.com/kaseido/Space-1889-After/wiki/The-Watching-Tradition)
 
-## [Martian Environmental Time](https://github.com/kaseido/Space-1889-After/wiki/Martian-Environmental-Time)
+### [Martian Environmental Time](https://github.com/kaseido/Space-1889-After/wiki/Martian-Environmental-Time)
 
-# Key Players
+## Key Players
 
-## [Kethren Tal](https://github.com/kaseido/Space-1889-After/wiki/Kethren-Tal)
+### [Kethren Tal](https://github.com/kaseido/Space-1889-After/wiki/Kethren-Tal)
 
-## [The Worm Cult](https://github.com/kaseido/Space-1889-After/wiki/The-Worm-Cult)
+### [The Worm Cult](https://github.com/kaseido/Space-1889-After/wiki/The-Worm-Cult)
 
-## [The Falkenrath Expedition](https://github.com/kaseido/Space-1889-After/wiki/The-Falkenrath-Expedition)
+### [The Falkenrath Expedition](https://github.com/kaseido/Space-1889-After/wiki/The-Falkenrath-Expedition)
 
-## [E. A. Wallis Budge](https://github.com/kaseido/Space-1889-After/wiki/E.-A.-Wallis-Budge)
+### [E. A. Wallis Budge](https://github.com/kaseido/Space-1889-After/wiki/E.-A.-Wallis-Budge)
 
-# GM Guides
+## GM Guides
 
-## [The Landscape Answer](https://github.com/kaseido/Space-1889-After/wiki/The-Landscape-Answer)
+### [The Landscape Answer](https://github.com/kaseido/Space-1889-After/wiki/The-Landscape-Answer)
 
-## [Martian Landscape Primer for the GM](https://github.com/kaseido/Space-1889-After/wiki/Martian-Landscape-Primer-for-the-GM)
+### [Martian Landscape Primer for the GM](https://github.com/kaseido/Space-1889-After/wiki/Martian-Landscape-Primer-for-the-GM)
+
+### [Running the Reflavored Magic of Venn and Tal](https://github.com/kaseido/Space-1889-After/wiki/Reflavored-Magic)
 
