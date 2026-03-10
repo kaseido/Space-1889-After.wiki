@@ -1,9 +1,12 @@
-New Syrtis
-A City With a Psychology
+**New Syrtis**
+
+**A City With a Psychology**
+
 New Syrtis is not merely Syrtis Major under a new name.
 It is a city that has accepted its own improbability.
 ________________________________________
-Urban Character
+**Urban Character**
+
 New Syrtis is:
 •	Overbuilt in some districts, abandoned in others
 •	Architecturally inconsistent
@@ -14,7 +17,8 @@ Ruins are integrated rather than cleared.
 The city does not aspire to beauty.
 It aspires to continuation.
 ________________________________________
-Cultural Ethos
+**Cultural Ethos**
+
 New Syrtis is quietly Jaarpadist in temperament, if not doctrine.
 Core assumptions:
 •	Mars will outlast any single power
@@ -27,7 +31,8 @@ This expresses itself in small ways:
 New Syrtis is loyal to Britain in theory.
 In practice, it is loyal to function.
 ________________________________________
-Political Reputation
+**Political Reputation**
+
 To outsiders:
 •	British officials see it as compromised
 •	Oenetropians see it as chastened
@@ -37,7 +42,8 @@ To Mars itself, New Syrtis is:
 This makes it cautious.
 And dangerous in ways that are hard to predict.
 ________________________________________
-Why New Syrtis Matters to the Broader Setting
+**Why New Syrtis Matters to the Broader Setting**
+
 New Syrtis is proof that:
 •	Colonial identity can localize
 •	Authority can survive humiliation
