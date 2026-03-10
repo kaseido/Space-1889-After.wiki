@@ -3,6 +3,8 @@ The Silent Decade on Mars (1889–1899)
 A reconstruction based on fragmentary Martian records, colonial correspondence, and post-hiatus political geography
 
 [__On The Decade of Silence__](https://github.com/kaseido/Space-1889-After/wiki/On-the-Decade-of-Silence)
+
+[Three Memories of the Same Decade](https://github.com/kaseido/Space-1889-After/wiki/Three-Memories-of-the-Same-Decade)
 ________________________________________
 **1889 — The End of Assumptions**
 
