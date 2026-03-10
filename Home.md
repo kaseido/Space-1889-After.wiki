@@ -1,6 +1,8 @@
 ![alt](https://github.com/kaseido/Space-1889-After/blob/main/campaign%20wallpaper.png)
 
 ## Setting 
+
+### [The Former Parhoon Protectorate](https://github.com/kaseido/Space-1889-After/wiki/The-Former-Parhoon-Protectorate)
 ### [Kheperet-Thosor](https://github.com/kaseido/Space-1889-After/wiki/Kheperet%E2%80%90Thosor)
 
 ### [The Meridian System](https://github.com/kaseido/Space-1889-After/wiki/The-Meridian-System)
