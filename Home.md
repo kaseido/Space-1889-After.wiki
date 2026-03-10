@@ -1,5 +1,9 @@
 ![alt](https://github.com/kaseido/Space-1889-After/blob/main/campaign%20wallpaper.png)
 
+# Setting 
+## [Kheperet-Thosor](https://github.com/kaseido/Space-1889-After/wiki/Kheperet%E2%80%90Thosor)
+
+
 # Player Characters
 
 ## Thomasin Hale
@@ -14,4 +18,3 @@
 
 ## [E. A. Wallis Budge](https://github.com/kaseido/Space-1889-After/wiki/E.-A.-Wallis-Budge)
 
-# Setting 
