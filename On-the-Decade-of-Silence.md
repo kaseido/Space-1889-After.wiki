@@ -1,4 +1,4 @@
-**`On the Decade of Silence`**
+_**On the Decade of Silence**_
 
 An Essay Attributed to T’shavai-en-Kel, Martian Archivist of the Southern Canal States (c. 1912)
 
