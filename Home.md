@@ -5,7 +5,7 @@
 
 ### [The Meridian System](https://github.com/kaseido/Space-1889-After/wiki/The-Meridian-System)
 
-## Culture
+## Culture & Politics
 
 ### [The Watching Tradition](https://github.com/kaseido/Space-1889-After/wiki/The-Watching-Tradition)
 
