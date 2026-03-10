@@ -1033,7 +1033,7 @@ ul
 -->
 </style>
 <!--[if gte mso 10]>
-<style>
+
  /* Style Definitions */
  table.MsoNormalTable
 	{mso-style-name:"Table Normal";
@@ -1056,7 +1056,7 @@ ul
 	mso-hansi-theme-font:minor-latin;
 	mso-font-kerning:1.0pt;
 	mso-ligatures:standardcontextual;}
-</style>
+
 <![endif]-->
 </head>
 
