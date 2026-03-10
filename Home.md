@@ -10,9 +10,9 @@
 ## [The Watching Tradition](https://github.com/kaseido/Space-1889-After/wiki/The-Watching-Tradition)
 ## [The Worm Cult](https://github.com/kaseido/Space-1889-After/wiki/The-Worm-Cult)
 
-## Key NPCs
+# Key NPCs
 
-### [E. A. Wallis Budge](https://github.com/kaseido/Space-1889-After/wiki/E.-A.-Wallis-Budge)
+## [E. A. Wallis Budge](https://github.com/kaseido/Space-1889-After/wiki/E.-A.-Wallis-Budge)
 
-### [Kethren Tal](https://github.com/kaseido/Space-1889-After/wiki/Kethren-Tal)
+## [Kethren Tal](https://github.com/kaseido/Space-1889-After/wiki/Kethren-Tal)
 
