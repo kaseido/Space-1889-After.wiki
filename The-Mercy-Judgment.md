@@ -1063,8 +1063,6 @@ ul
 <body lang=EN-US style='tab-interval:.5in;word-wrap:break-word'>
 <!--StartFragment-->
 
-<p class=MsoNormal><b>The Mercy Judgment of Kheperet-Thosor<o:p></o:p></b></p>
-
 <p class=MsoNormal><b>The Final Decision of the Canal Civilization<o:p></o:p></b></p>
 
 <p class=MsoNormal><b>Overview<o:p></o:p></b></p>
