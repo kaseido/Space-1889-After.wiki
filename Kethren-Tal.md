@@ -59,6 +59,7 @@ Tal frames it as:
 That philosophical divergence drives everything about their tone.
 ________________________________________
 Emotional Baseline
+
 Tal’s emotional register is sorrowful calm.
 Not rage
 Not fanatic intensity
@@ -71,6 +72,7 @@ Measured
 Certain
 ________________________________________
 Physical Presence
+
 Tal’s physicality reinforces their worldview.
 •	Always barefoot
 •	Minimal gestures
@@ -80,6 +82,7 @@ They rarely step toward others; they allow others to approach them.
 This subtly places the players in the position of entering Tal’s space, not confronting them.
 ________________________________________
 Conversational Rhythm
+
 Tal uses three patterns repeatedly.
 1. Listening before answering
 Tal lets players finish speaking fully.
@@ -107,6 +110,7 @@ Example tone:
 “Now it rests.”
 ________________________________________
 What Tal Knows
+
 Tal has knowledge the players do not yet possess.
 They know:
 •	the tribunal function of Kheperet-Thosor
@@ -116,6 +120,7 @@ But Tal does not present this as secret knowledge.
 Instead they treat it as obvious reality.
 ________________________________________
 Tal’s View of the Party
+
 Tal does not see the players as enemies.
 They see them as children interfering with hospice care.
 Each character occupies a different place in Tal’s perception.
@@ -127,25 +132,30 @@ Possible line:
 “You understand necessity. You resist it.”
 ________________________________________
 Hale
+
 Tal finds Hale interesting.
 Hale might understand Mars as a living organism.
 Tal will probe her perspective.
 ________________________________________
 Phoebe
+
 Tal sees Phoebe as a scholar still inside human assumptions.
 Respectful but dismissive.
 ________________________________________
 Hafiz
+
 Tal sees Hafiz as someone fascinated by systems.
 Tal may say:
 “You admire the machinery of the world.”
 ________________________________________
 Cipher
+
 Tal finds Cipher difficult to categorize.
 Cipher interprets symbols rather than systems.
 Tal may respond cryptically.
 ________________________________________
 Tal’s Relationship with Venn
+
 This is crucial.
 Tal and Venn are mirror heretics.
 Both rejected the Chapter’s passive archival role.
@@ -160,6 +170,7 @@ Not friendship.
 A shared understanding that the other chose wrongly.
 ________________________________________
 Tal’s Moral Position
+
 Tal genuinely believes the following:
 1.	Mars is entering its final ecological phase.
 2.	The ancient system was designed to manage decline, not prevent it.
@@ -168,6 +179,7 @@ Tal is not trying to destroy Mars.
 They are trying to prevent the illusion that Mars can be restored.
 ________________________________________
 When Tal Becomes Dangerous
+
 Tal rarely raises their voice.
 But there are two triggers.
 1. Mockery
@@ -179,6 +191,7 @@ If the players insist the system must be restarted immediately, Tal becomes firm
 “Then you will learn why the seal was placed.”
 ________________________________________
 Tal’s Goal in the Conversation
+
 Tal is not trying to defeat the players.
 Tal is trying to achieve one of three outcomes:
 1.	convince them to leave the site sealed
@@ -188,6 +201,7 @@ Tal accepts that they may fail.
 This makes them feel sincere rather than manipulative.
 ________________________________________
 Tone Guide for Dialogue
+
 If you want a quick internal rule while speaking as Tal:
 Speak like a doctor explaining a terminal diagnosis.
 Not dramatic.
@@ -195,6 +209,7 @@ Not mystical.
 Quietly inevitable.
 ________________________________________
 The Emotional Effect on the Table
+
 If played this way, Tal produces three reactions:
 1.	unease — they are calm where players expect hostility
 2.	intellectual engagement — their arguments are not easily dismissed
