@@ -85,3 +85,31 @@ That position faces directly toward the canal basin.
 This terrace communicates that the cult is not only guarding the judgment—they are witnessing it.
 ________________________________________
 
+Kheperet-Thosor — GM Spatial Diagram
+                    Tribunal Terrace
+                (Tal + standing stones)
+                          ▲
+                          │
+                   Final Stair (short)
+                          │
+                          │
+                    Ledger Terrace
+         (records, markers, old administrative level)
+                          ▲
+                          │
+                Main Stair carved in basin wall
+                          │
+                          │
+                    Basin Floor
+      (wind instrument basin / dust spirals / footprints)
+                          ▲
+                          │
+                Saboteurs working at mechanism
+                 (base of the stair / terrace wall)
+                          ▲
+                          │
+                Descent path from Western Drop
+                          ▲
+                          │
+                     Basin Rim
+              (first view of terraces and court)
