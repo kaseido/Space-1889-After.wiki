@@ -5,14 +5,13 @@
 ### [New Syrtis](https://github.com/kaseido/Space-1889-After/wiki/New-Syrtis)
 ### [The Former Parhoon Protectorate](https://github.com/kaseido/Space-1889-After/wiki/The-Former-Parhoon-Protectorate)
 ### [Kheperet-Thosor](https://github.com/kaseido/Space-1889-After/wiki/Kheperet%E2%80%90Thosor)
-
 ### [The Meridian System](https://github.com/kaseido/Space-1889-After/wiki/The-Meridian-System)
 
 ## Culture & Politics
 
 ### [The Watching Tradition](https://github.com/kaseido/Space-1889-After/wiki/The-Watching-Tradition)
-
 ### [Martian Environmental Time](https://github.com/kaseido/Space-1889-After/wiki/Martian-Environmental-Time)
+### [German Colonial Policy on Mars](https://github.com/kaseido/Space-1889-After/wiki/German-Colonial-Policy-on-Mars)
 
 ## Key Players
 
