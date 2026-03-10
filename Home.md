@@ -7,7 +7,7 @@
 
 # Culture
 
-[The Watching Tradition](https://github.com/kaseido/Space-1889-After/wiki/The-Watching-Tradition)
+## [The Watching Tradition](https://github.com/kaseido/Space-1889-After/wiki/The-Watching-Tradition)
 
 
 ## Player Characters
