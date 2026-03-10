@@ -2,3 +2,4 @@
 
 ### [Session 0.5: After Hours](https://github.com/kaseido/Space-1889-After/wiki/Session-0.5:-After-Hours)
 ### [Session 1: The Last Canal](https://github.com/kaseido/Space-1889-After/wiki/Session-1:-The-Last-Canal)
+### [Session 2: The 10:15 to Parhoon](https://github.com/kaseido/Space-1889-After/wiki/Session-2:-The-10:15-to-Parhoon)
