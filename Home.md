@@ -25,3 +25,5 @@
 
 ### [E. A. Wallis Budge](https://github.com/kaseido/Space-1889-After/wiki/E.-A.-Wallis-Budge)
 
+### [Kethren Tal](https://github.com/kaseido/Space-1889-After/wiki/Kethren-Tal)
+
