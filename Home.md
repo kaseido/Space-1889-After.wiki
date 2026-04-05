@@ -1,5 +1,7 @@
 ![alt](https://github.com/kaseido/Space-1889-After/blob/main/campaign%20wallpaper.png)
 
+## [Session Recaps](https://github.com/kaseido/Space-1889-After/wiki/Session-Recaps)
+
 ## Setting 
 
 ### [New Syrtis](https://github.com/kaseido/Space-1889-After/wiki/New-Syrtis)
@@ -33,5 +35,4 @@
 ### [Running the Reflavored Magic of Venn and Tal](https://github.com/kaseido/Space-1889-After/wiki/Reflavored-Magic)
 ### [Foundational Worldbuilding](https://github.com/kaseido/Space-1889-After/wiki/Foundational-Wordbuilding)
 
-## [Session Recaps](https://github.com/kaseido/Space-1889-After/wiki/Session-Recaps)
 
