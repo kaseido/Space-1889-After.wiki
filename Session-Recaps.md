@@ -7,5 +7,5 @@
 ### [Session 3: Two Degrees, Part 2](https://github.com/kaseido/Space-1889-After/wiki/Session-3:-Two-Degrees,-Part-2)
 ### [Session 4: The Irregular District](https://github.com/kaseido/Space-1889-After/wiki/Session-4:-The-Irregular-District)
 ### [Session 5: The Judgment Terrace](https://github.com/kaseido/Space-1889-After/wiki/Session-5:-The-Judgment-Terrace)
-
+### [Session 6: The Falkenrath Expedition](https://github.com/kaseido/Space-1889-After/wiki/Session-6:-The-Falkenrath-Expedition)
 ## Book Two: The Red Observatory
