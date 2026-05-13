@@ -1,5 +1,7 @@
 # The Archive of First Courses
 
+A facility of [The Chapter](https://github.com/kaseido/Space-1889-After/wiki/The-Chapter)
+
 The “First Courses” appear to refer not merely to canals in the physical sense, but to:
 
 * primordial alignments
