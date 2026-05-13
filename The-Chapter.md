@@ -23,9 +23,7 @@ o	doctrinal conservatives
 
 o	and those willing to reinterpret old knowledge 
 
-The important thing is that the Chapter does not fully understand the systems it protects. That distinction has become central to the campaign.
-
-The Chapter inherited:
+The important thing is that the Chapter does not fully understand the systems it protects. That distinction has become central to the campaign. The Chapter inherited:
 
 •	procedures 
 
