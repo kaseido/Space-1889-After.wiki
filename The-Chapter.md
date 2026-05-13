@@ -34,17 +34,14 @@ The Chapter inherited:
 •	astronomical practices 
 
 •	hydraulic rites 
+
 •	observational disciplines 
 
 •	and fragments of interpretive frameworks 
 
 …but not necessarily the originating theory.
 
-So much of their culture functions like:
-
-“maintenance without complete comprehension.”
-
-Which mirrors the broader state of late-19th-century science in the setting:
+So much of their culture functions like “maintenance without complete comprehension.” Which mirrors the broader state of late-19th-century science in the setting:
 
 •	Victorian empires understand etherflight without fully understanding the ether 
 
