@@ -140,6 +140,26 @@ If the Meridian system touches pressure or circulation regulation, she becomes c
 
 She is a Phase-2 escalation character.
 
+## Brandt
 
+Field engineer / infrastructure operator
+
+Role: Execution authority
+
+Brandt answers: can this mechanism actually be engaged safely?
+
+He translates theory into:
+
+•	excavation feasibility 
+
+•	seal stability 
+
+•	activation sequence risk 
+
+•	load-bearing integrity 
+
+•	mechanical survivability 
+
+He is not security. He is not a soldier first. He is the person who makes ancient machines move without destroying them.
 
 
