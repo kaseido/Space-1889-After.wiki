@@ -1,7 +1,5 @@
 # The Archive of First Courses
 
-This has become one of the most evocative concepts in the campaign.
-
 The “First Courses” appear to refer not merely to canals in the physical sense, but to:
 
 * primordial alignments
