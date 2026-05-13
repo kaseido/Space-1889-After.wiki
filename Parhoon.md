@@ -5,6 +5,11 @@
 ## Places
 
 ### Narrow Lantern Boardinghouse
+
+The Narrow Lantern Boardinghouse stands three stories high, narrower than it is tall, its windows set deep into stone. The sign is modest. The door is open. The eponymous lantern beside the door has already been trimmed for the evening; its light is steady, not bright.
+
+The artwork in the rooms and halls is local artists, local scenes, mediocre but serviceable.
+
 * Mrs. Carroway, Proprietress
 
 ### Unnamed British Teahouse
