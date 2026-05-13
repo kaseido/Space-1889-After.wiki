@@ -5,7 +5,7 @@
 ## Setting 
 
 ### [New Syrtis](https://github.com/kaseido/Space-1889-After/wiki/New-Syrtis)
-### [The Former Parhoon Protectorate](https://github.com/kaseido/Space-1889-After/wiki/The-Former-Parhoon-Protectorate)
+### [Parhoon](https://github.com/kaseido/Space-1889-After/wiki/Parhoon)
 ### [Kheperet-Thosor](https://github.com/kaseido/Space-1889-After/wiki/Kheperet%E2%80%90Thosor)
 ### [The Meridian System](https://github.com/kaseido/Space-1889-After/wiki/The-Meridian-System)
 
