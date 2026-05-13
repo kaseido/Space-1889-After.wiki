@@ -18,6 +18,8 @@
 
 ## Key Players
 
+### [Sister Calyrra Venn](https://github.com/kaseido/Space-1889-After/wiki/Sister-Calyrra-Venn)
+
 ### [Kethren Tal](https://github.com/kaseido/Space-1889-After/wiki/Kethren-Tal)
 
 ### [The Worm Cult](https://github.com/kaseido/Space-1889-After/wiki/The-Worm-Cult)
