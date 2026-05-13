@@ -6,6 +6,6 @@
 
 ## Lotte Reinhardt
 
-### Sgt. Karl Mertens
+## Sgt. Karl Mertens
 
-### Jariq
+## Jariq
