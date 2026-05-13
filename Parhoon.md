@@ -19,9 +19,6 @@ Above the door hangs a painted sign in English—The Old Course—the lettering 
 
 Inside, the room is deeper than it is wide. Light enters from canal-facing windows and from a narrow rear door left ajar for air. The bar runs the length of one wall. No polished brass, no ornament—just taps, clean glasses, and a ledger tucked beneath the counter. A chalkboard lists two ales, a dark bitter, and a midday stew.
 
-
-* Canal-side pub
-
 ### The Harmonization Office
 
 The Harmonization Office stands at a bend where two canal districts meet. The building is taller than its frontage suggests, its façade divided evenly: Imperial stone cut square and clean above, older masonry incorporated below without apology. Two inscriptions flank the entrance—one in Imperial Standard, one in Gorovaani script—carved to equal depth. Clerks move in and out with folios tucked beneath their arms. No one hurries, but no one lingers.
