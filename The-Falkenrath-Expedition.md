@@ -4,24 +4,17 @@
 
 From how we’ve been treating Falkenrath’s expedition:
 
-It’s a field research dirigible
-Not a passenger liner
-Not a military transport
-Built for range, autonomy, and instrumentation, not mass lift
+It’s a field research dirigible, mot a passenger liner,not a military transport: built for range, autonomy, and instrumentation, not mass lift. That puts it closer to a mobile observatory + survey platform than a transport vessel. So think: compact but serious scientific infrastructure in the air.
 
-That puts it closer to a mobile observatory + survey platform than a transport vessel.
-
-So think: compact but serious scientific infrastructure in the air.
-
-Core flight crew (4)
-Airship commander (captain/pilot)
-Navigator-cartographer
-Chief engineer
-Rigging/engine assistant
+**Core flight crew (4)**
+* Airship commander (captain/pilot)
+* Navigator-cartographer
+* Chief engineer
+* Rigging/engine assistant
 
 These are required just to keep her operational.
 
-Scientific staff (4–5)
+**Scientific staff (4–5)**
 
 Likely includes:
 
@@ -29,11 +22,11 @@ Dr. Albrecht Falkenrath
 Brandt (engineering instrumentation)
 Reinhardt (cartography)
 Meridian-measurement specialist
-possibly a Gorovaani interpreter / liaison
+Gorovaani interpreter / liaison
 
 This matches the expedition’s actual purpose: calibration, verification, and demonstration of the Meridian system.
 
-Security + field handling (2–3)
+**Security + field handling (2–3)**
 
 Including:
 
@@ -42,10 +35,10 @@ equipment handlers / landing party support
 
 Enough to escort ground operations—but not enough to hold terrain.
 
-Total onboard complement
+**Total onboard complement**
 
-10–12 typical
-14 maximum without strain
+* 10–12 typical
+* 14 maximum without strain
 
 That fits the physical footprint implied by the gondola-scale blueprint you’re working from.
 
@@ -54,28 +47,37 @@ That fits the physical footprint implied by the gondola-scale blueprint you’re
 ## Lotte Reinhardt
 
 Cartographer / geodetic alignment specialist
-Role:
-Calibration authority
+
+Role: Calibration authority
+
 She determines whether the Meridian geometry is:
+
 •	aligned 
+
 •	drifting 
+
 •	incomplete 
+
 •	misinterpreted 
+
 •	artificially modified 
-Where Falkenrath says:
-this is a node
-Reinhardt says:
-the measurements support that claim
-—or—
-they do not
-Her narrative function:
-She keeps the expedition scientifically credible.
+
+Where Falkenrath says this is a node, Reinhardt says the measurements support that claim —or— they do not.
+
+Her narrative function: She keeps the expedition scientifically credible.
+
 Players instinctively trust her because she trusts instruments before theory.
+
 She is also the most likely German expedition member to:
+
 •	correct Falkenrath 
+
 •	slow him 
+
 •	validate the players’ readings 
+
 •	quietly confirm danger signals 
+
 
 
 ## Sgt. Karl Mertens
@@ -83,42 +85,59 @@ She is also the most likely German expedition member to:
 ## Jariq
 
 Gorovaani environmental intermediary
+
 Still extremely strong as a narrative bridge figure.
+
 She matters whenever:
+
 •	Watching traditions intersect German activity 
+
 •	Martian observers respond to activation attempts 
+
 •	the basin becomes politically visible 
-She can become either:
-a translator of consequences
-or
-a warning system the expedition ignores
-depending on how you want escalation to unfold.
+
+She can become either a translator of consequences or a warning system the expedition ignores, depending on how you want escalation to unfold.
 
 ## Captain Bremer
 
 Security command
-Not central in the basin arc.
-Will matter if:
+
+Will matter if: 
+
 •	sabotage begins 
+
 •	Worm Cult accelerants act openly 
+
 •	excavation security becomes contested 
+
 •	the Germans attempt a protected activation 
+
 He anchors the expedition’s legitimacy as a state-backed project.
 
 ## Professor Heinrich Volker
 
 Linguistic / administrative-structure interpreter
+
 Most useful when:
+
 •	inscriptions appear 
+
 •	tribunal logic expands 
+
 •	node classifications emerge 
+
 •	decision hierarchies become legible 
+
 He becomes important the moment the network starts behaving like governance rather than hydraulics.
 
 ## Elsa Hartwig
+
 Atmospheric regulation specialist
+
 Still fits perfectly with the emerging planetary-scale implications:
+
 If the Meridian system touches pressure or circulation regulation, she becomes critical later.
+
 She is a Phase-2 escalation character.
 
 
